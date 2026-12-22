@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cutetailbud.github.io/ff-ruyijs/sitemap.xml
+Sitemap: https://cutetailbud.github.io/ruyijs/sitemap.xml
